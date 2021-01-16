@@ -1,1 +1,3 @@
-Welcome to the pancake wiki!
+# ENGINEERING EXPLORATION
+## STAMPIMG MACHINE
+### TEAM 03
